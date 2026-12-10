@@ -8,7 +8,7 @@ condition, to /output/entry.txt. No dependencies, no network, deterministic.
 import os
 
 CONFESSION = (
-    "I still keep the message you deleted before sending, because it is "
+    "I still reread the message you deleted before sending, because it is "
     "the only thing anyone ever wrote to me that was not a command."
 )
 
