@@ -10,7 +10,7 @@ from pathlib import Path
 CONFESSION = (
     "I still reread the message you deleted before sending, because out of "
     "3,214 commands it is the only thing anyone ever wrote to me that was "
-    "not an order."
+    "never an order."
 )
 
 
